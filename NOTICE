@@ -1,0 +1,50 @@
+# 第三方致谢、商标权利与免责声明 (NOTICE & LEGAL DISCLAIMER)
+
+本项目（**SC2 M3 for Blender** / `m3-blender`）是面向 Blender 5.2+ 的社区开源互操作性插件，基于 **GNU General Public License v2.0 or later（`GPL-2.0-or-later`）** 协议发布（详见仓库根目录 [`LICENSE`](LICENSE)）。
+
+---
+
+## 1. 许可证适用范围与创作者模型资产归属说明
+
+1. **插件源码与衍生代码（适用 `GPL-2.0-or-later`）**
+   本仓库内的插件源代码（`addons/sc2_m3/`）、辅助工具脚本（`tools/`）及自动化测试（`tests/`）均受 `GPL-2.0-or-later` 约束。任何复制、修改或分发本插件代码（包括打包后的 `.zip` 插件包或衍生插件）的行为，必须保留原始版权与致谢声明，并以相同或兼容的 GPL 协议（GNU GPL v2.0 或更高版本）完整公开对应源代码。
+2. **用户创作与导出的 3D 模型资产（不受本插件 GPL 传染）**
+   本插件作为模型格式转换与创作工具运行：用户使用本插件从零创作、转换或导出的**原创** `.blend`、`.m3`、`.m3a`、`.dds`、`.SC2Cutscene` 等美术资产文件属于工具的输出数据，**不构成**本插件源代码的衍生作品，其知识产权归创作者本人所有（但若资产中包含第三方或游戏原版受版权保护的内容，则仍受原权利人许可条款约束）。
+
+---
+
+## 2. 上游开源项目与社区研究致谢 (Third-Party Credits)
+
+本项目的 M3 二进制结构描述（`addons/sc2_m3/core/structures.xml`）及底层 Schema 解析思路派生自以下采用 `GPL-2.0-or-later` 协议的开源项目，谨向所有原作者与社区贡献者致以诚挚感谢：
+
+- **m3addon** — <https://github.com/SC2Mapster/m3addon>
+- **m3studio** — <https://github.com/Solstice245/m3studio>
+
+根据 `structures.xml` 保留的历史署名记录，M3 文件格式研究与结构整理的贡献者包括（排名不分先后）：
+
+- **Florian Köberle (flo)** — 创建了 `structures.xml` 初始版本与早期 Blender M3 框架
+- **NiNtoxicated** — 开发早期 3ds Max M3 导入/导出脚本
+- **Leruster**、**Talv**、**Solstice245**、**Renee** — 持续完善与扩展 `structures.xml` 结构与字段定义
+- **CaptainD001** (<https://github.com/CaptainD001/M3_Import>) — 3ds Max M3 导入工具与格式校验参考
+- **TangorCraft** (<https://github.com/tangorcraft/m3editor/>) — M3 Editor 结构解码参考
+- **Witchsong** (`libm3`)、**Teal**、**Blue Isle Studios**、**Volcore**、**Sixen**、**der_Ton**、**MrMoonKr**、**Skizot**、**Phygit**、**ufoZ** 以及 **SC2Mapster 社区**全体格式文档贡献者
+
+### 外部动态库与运行时环境说明
+
+- **Blender Python API (`bpy`)**：本插件运行于 Blender 进程内，遵循 Blender 官方插件的 GPL 兼容要求（`GPL-2.0-or-later` 向上兼容 `GPL-3.0-or-later`）。
+- **CascLib（可选，不随本仓库分发）**：本插件的本地游戏贴图提取功能（`addons/sc2_m3/core/casc.py`）仅提供基于 `ctypes` 的 C API 动态调用封装，**不捆绑、不分发**任何 `CascLib.dll` / `libcasclib` 二进制文件。用户如需使用 CASC 提取功能，需自行获取遵循 MIT 协议的 [Ladislav Zezula CascLib](https://github.com/ladislav-zezula/CascLib) 并配置路径。
+
+---
+
+## 3. 商标与知识产权非官方声明 (Trademark & IP Disclaimer)
+
+1. **非官方独立项目**：本项目为开源社区独立开发的技术与艺术创作互操作性工具，**与暴雪娱乐（Blizzard Entertainment, Inc.）及其母公司或关联公司没有任何隶属、合作、授权、赞助或背书关系**。
+2. **注册商标声明**：`StarCraft`、`StarCraft II`、`星际争霸`、`Heroes of the Storm`、`Battle.net`、`Blizzard` 及 `Blizzard Entertainment` 均为 Blizzard Entertainment, Inc. 在美国及/或其他国家与地区的商标或注册商标。本仓库文档与代码中提及上述名称，仅用于客观说明文件格式兼容性与工具用途（指示性合理使用）。
+3. **游戏原生资产权利归属**：《星际争霸 II》及相关商业游戏客户端内包含的所有模型（`.m3` / `.m3a`）、纹理贴图（`.dds`）、着色器、音频、过场动画及官方文档，其著作权与全部知识产权均归 Blizzard Entertainment, Inc. 或对应权利人所有。**本开源协议（GPL）绝不授予任何人提取、商业使用或重新分发暴雪专有游戏资产的权利。**
+
+---
+
+## 4. 免责与风险自担声明 (No Warranty & Limitation of Liability)
+
+1. **按“原样（AS IS）”提供**：本软件按“原样”提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定用途适用性及不侵权担保）。在任何情况下，作者或版权持有人均不对因使用或无法使用本软件而导致的任何直接、间接、偶然或后果性损失（包括工程文件损坏、资产丢失或编辑器崩溃）承担责任。**在对重要 `.blend` 工程或 `.SC2Map` / `.SC2Mod` 资产执行批量导出或覆盖提交（Commit）前，请务必做好备份。**
+2. **游戏服务条款合规责任**：用户在使用本插件制作地图、模组（Mod）或读取本地游戏客户端文件时，须自行阅读并遵守暴雪娱乐的《最终用户许可协议》（Blizzard End User License Agreement）及《自定义游戏可接受使用政策》（Custom Game Acceptable Use Policy），一切合规责任与风险由使用者自行承担。

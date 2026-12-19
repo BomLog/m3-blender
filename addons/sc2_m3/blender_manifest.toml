@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "sc2_m3"
+version = "0.5.0"
+name = "SC2 M3"
+tagline = "StarCraft II (.m3 / .m3a) model import, authoring, and export"
+maintainer = "m3-blender contributors"
+type = "add-on"
+
+website = "https://github.com/BomLog/m3-blender"
+tags = ["Import-Export", "Animation", "Game Engine"]
+
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-2.0-or-later"]
+copyright = [
+    "2026 m3-blender contributors",
+    "Portions derived from m3addon and m3studio contributors",
+]
+
+[permissions]
+files = "Import and export StarCraft II (.m3/.m3a) models, convert DDS textures, read local CASC archives, and write SC2 Cutscene preview files"

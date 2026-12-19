@@ -1,0 +1,50 @@
+﻿# Blizzard / third-party game assets & proprietary docs kept locally only (NEVER commit)
+SC2ArtTools_中文文档.md
+tests/data/*.m3
+tests/data/*.m3a
+tests/data/*.dds
+tests/data/Assets/
+docs/demo/*.m3
+docs/demo/*.m3a
+docs/demo/Assets/
+docs/hyperion/*.m3
+docs/hyperion/*.m3a
+docs/hyperion/*.blend
+docs/hyperion/*.blend1
+docs/hyperion/Assets/
+
+# Python / OS / Blender backup & transaction caches
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+.DS_Store
+Thumbs.db
+.sc2_write_*
+.sc2_backup_*
+.sc2_transaction_*.json
+tests/.tmp/
+tests/output/
+
+# Local build/delivery artifacts, extracted game assets and caches
+dist/
+deliverables/
+extracted_hots_all/
+extracted_hots_vfx/
+w3_casc_cache/
+optix7cache.db
+
+# Local private experiment workspaces & personal asset conversion scripts
+tasks/
+EVA_01/
+SwarmFilm/
+游龙/
+烬凰/
+虫海*/
+风暴崛起/
+걄/
+tools/boomfirst_image.ps1
+tools/*hots*.py
+tools/*riftbreaker*.py
+tools/*eva*.py
+tools/render_*.py

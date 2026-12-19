@@ -1,0 +1,39 @@
+休伯利安（Arcade Battlecruiser）材质表
+来源文件：docs/hyperion/hyperion.m3
+骨骼 80　分区 3　材质 5　动画片段 7
+
+========================================================================
+材质：Standard_8
+  混合模式：不透明　标志：不投影　优先级：0　alpha test：0
+  decal  Assets/Textures/Decal_Terran01_01.dds   [本地已有]
+  diff   Assets/Textures/Battlecruiser_Diffuse.dds   [本地已有]
+  emis1  Assets/Textures/Battlecruiser_Emissive.dds   [本地已有]
+  norm   Assets/Textures/Battlecruiser_Normal.dds   [本地已有]
+  spec   Assets/Textures/Battlecruiser_Emissive.dds   [本地已有]
+
+材质：red light
+  混合模式：加法　标志：不投影、加法混合　优先级：6　alpha test：0
+  emis1  Assets/Textures/Glow_Red1.dds   [本地已有]
+
+材质：9 - Defaultaa
+  混合模式：加法　标志：不投影　优先级：3　alpha test：0
+  emis1  Assets/Textures/Glow_Haze1.dds   [本地已有]
+
+材质：thrusters
+  混合模式：加法　标志：不投影、加法混合　优先级：10　alpha test：0
+  emis1  Assets/Textures/Flame3_R1.dds   [本地已有]
+
+材质：Standard_9
+  混合模式：加法　标志：不投影、alpha test、加法混合　优先级：0　alpha test：0
+  diff   Assets/Textures/grad2b_Orange.dds   [本地已有]
+
+========================================================================
+贴图清单（Assets/Textures）
+  Battlecruiser_Diffuse.dds        已有
+  Battlecruiser_Emissive.dds       已有
+  Battlecruiser_Normal.dds         已有
+  Decal_Terran01_01.dds            已有
+  Flame3_R1.dds                    已有
+  Glow_Haze1.dds                   已有
+  Glow_Red1.dds                    已有
+  grad2b_Orange.dds                已有
